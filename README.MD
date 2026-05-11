@@ -13,7 +13,7 @@ The application performs basic student management operations using an in-memory 
 - Java
 - Spring Boot
 - Spring Web
-- Maven
+- Maven 
 - Postman
 
 ---
