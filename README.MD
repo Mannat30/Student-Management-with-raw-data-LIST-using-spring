@@ -8,7 +8,7 @@ The application performs basic student management operations using an in-memory 
 
 ---
 
-# 🛠 Technologies Used
+# 🛠 Technologies Uses
 
 - Java
 - Spring Boot
